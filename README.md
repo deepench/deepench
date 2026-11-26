@@ -19,15 +19,15 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#346](https://github.com/themegrill/colormag/issues/346) in [themegrill/colormag](https://github.com/themegrill/colormag)
-2. 🎉 Merged PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
-3. ℹ️ Assigned PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
-4. 💪 Opened PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
-5. 🎉 Merged PR [#1684](https://github.com/themegrill/everest-forms/pull/1684) in [themegrill/everest-forms](https://github.com/themegrill/everest-forms)
-6. 🎉 Merged PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
-7. 🗣 Commented on [#368](https://github.com/themegrill/colormag/pull/368#issuecomment-7001391887) in [themegrill/colormag](https://github.com/themegrill/colormag)
-8. ℹ️ Assigned PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
-9. ℹ️ Labeled PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
+1. 🚀 Published release [v1.0.5](https://github.com/themegrill/themegrill-sdk/releases/tag/v1.0.5) in [themegrill/themegrill-sdk](https://github.com/themegrill/themegrill-sdk)
+2. 🔒 Closed issue [#346](https://github.com/themegrill/colormag/issues/346) in [themegrill/colormag](https://github.com/themegrill/colormag)
+3. 🎉 Merged PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
+4. ℹ️ Assigned PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
+5. 💪 Opened PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
+6. 🎉 Merged PR [#1684](https://github.com/themegrill/everest-forms/pull/1684) in [themegrill/everest-forms](https://github.com/themegrill/everest-forms)
+7. 🎉 Merged PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
+8. 🗣 Commented on [#368](https://github.com/themegrill/colormag/pull/368#issuecomment-7001391887) in [themegrill/colormag](https://github.com/themegrill/colormag)
+9. ℹ️ Assigned PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
 10. ℹ️ Labeled PR [#369](https://github.com/themegrill/colormag/pull/369) in [themegrill/colormag](https://github.com/themegrill/colormag)
 <!--END_SECTION:activity-->
 
