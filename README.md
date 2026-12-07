@@ -19,16 +19,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-2. ℹ️ Assigned PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-3. 💪 Opened PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-4. 🎉 Merged PR [#372](https://github.com/themegrill/colormag/pull/372) in [themegrill/colormag](https://github.com/themegrill/colormag)
-5. ℹ️ Assigned PR [#372](https://github.com/themegrill/colormag/pull/372) in [themegrill/colormag](https://github.com/themegrill/colormag)
-6. 💪 Opened PR [#372](https://github.com/themegrill/colormag/pull/372) in [themegrill/colormag](https://github.com/themegrill/colormag)
-7. 🚀 Published release [2.1.5](https://github.com/themegrill/themegrill-demo-importer/releases/tag/2.1.5) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
-8. 🚀 Published release [v1.0.5](https://github.com/themegrill/themegrill-sdk/releases/tag/v1.0.5) in [themegrill/themegrill-sdk](https://github.com/themegrill/themegrill-sdk)
-9. 🔒 Closed issue [#346](https://github.com/themegrill/colormag/issues/346) in [themegrill/colormag](https://github.com/themegrill/colormag)
-10. 🎉 Merged PR [#370](https://github.com/themegrill/colormag/pull/370) in [themegrill/colormag](https://github.com/themegrill/colormag)
+1. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7477051415) in [themegrill/colormag](https://github.com/themegrill/colormag)
+2. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7474328900) in [themegrill/colormag](https://github.com/themegrill/colormag)
+3. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7474199960) in [themegrill/colormag](https://github.com/themegrill/colormag)
+4. ℹ️ Assigned PR [#376](https://github.com/themegrill/colormag/pull/376) in [themegrill/colormag](https://github.com/themegrill/colormag)
+5. 💪 Opened PR [#376](https://github.com/themegrill/colormag/pull/376) in [themegrill/colormag](https://github.com/themegrill/colormag)
+6. 🎉 Merged PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+7. ℹ️ Assigned PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+8. 💪 Opened PR [#1624](https://github.com/themegrill/user-registration/pull/1624) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+9. 🎉 Merged PR [#372](https://github.com/themegrill/colormag/pull/372) in [themegrill/colormag](https://github.com/themegrill/colormag)
+10. ℹ️ Assigned PR [#372](https://github.com/themegrill/colormag/pull/372) in [themegrill/colormag](https://github.com/themegrill/colormag)
 <!--END_SECTION:activity-->
 
 </details>
