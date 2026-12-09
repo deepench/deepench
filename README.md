@@ -19,16 +19,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7506853103) in [themegrill/colormag](https://github.com/themegrill/colormag)
-2. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7506677550) in [themegrill/colormag](https://github.com/themegrill/colormag)
-3. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7505392991) in [themegrill/colormag](https://github.com/themegrill/colormag)
-4. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7505333640) in [themegrill/colormag](https://github.com/themegrill/colormag)
-5. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7478841815) in [themegrill/colormag](https://github.com/themegrill/colormag)
-6. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7477051415) in [themegrill/colormag](https://github.com/themegrill/colormag)
-7. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7474328900) in [themegrill/colormag](https://github.com/themegrill/colormag)
-8. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7474199960) in [themegrill/colormag](https://github.com/themegrill/colormag)
-9. ℹ️ Assigned PR [#376](https://github.com/themegrill/colormag/pull/376) in [themegrill/colormag](https://github.com/themegrill/colormag)
-10. 💪 Opened PR [#376](https://github.com/themegrill/colormag/pull/376) in [themegrill/colormag](https://github.com/themegrill/colormag)
+1. 🎉 Merged PR [#1643](https://github.com/themegrill/user-registration/pull/1643) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+2. 💪 Opened PR [#1643](https://github.com/themegrill/user-registration/pull/1643) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+3. 🎉 Merged PR [#1642](https://github.com/themegrill/user-registration/pull/1642) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+4. 💪 Opened PR [#1642](https://github.com/themegrill/user-registration/pull/1642) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+5. 🎉 Merged PR [#376](https://github.com/themegrill/colormag/pull/376) in [themegrill/colormag](https://github.com/themegrill/colormag)
+6. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7506853103) in [themegrill/colormag](https://github.com/themegrill/colormag)
+7. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7506677550) in [themegrill/colormag](https://github.com/themegrill/colormag)
+8. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7505392991) in [themegrill/colormag](https://github.com/themegrill/colormag)
+9. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7505333640) in [themegrill/colormag](https://github.com/themegrill/colormag)
+10. 🗣 Commented on [#376](https://github.com/themegrill/colormag/pull/376#issuecomment-7478841815) in [themegrill/colormag](https://github.com/themegrill/colormag)
 <!--END_SECTION:activity-->
 
 </details>
