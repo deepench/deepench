@@ -19,16 +19,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#186](https://github.com/themegrill/themegrill-demo-importer/pull/186) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
-2. 💪 Opened PR [#186](https://github.com/themegrill/themegrill-demo-importer/pull/186) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
-3. 🚀 Published release [2.1.6](https://github.com/themegrill/themegrill-demo-importer/releases/tag/2.1.6) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
-4. 🗣 Commented on [#184](https://github.com/themegrill/themegrill-demo-importer/issues/184#issuecomment-7580115450) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
-5. 🎉 Merged PR [#1644](https://github.com/themegrill/user-registration/pull/1644) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-6. ℹ️ Assigned PR [#1644](https://github.com/themegrill/user-registration/pull/1644) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-7. 💪 Opened PR [#1644](https://github.com/themegrill/user-registration/pull/1644) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-8. 🎉 Merged PR [#1643](https://github.com/themegrill/user-registration/pull/1643) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-9. 💪 Opened PR [#1643](https://github.com/themegrill/user-registration/pull/1643) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
-10. 🎉 Merged PR [#1642](https://github.com/themegrill/user-registration/pull/1642) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
+1. 🎉 Merged PR [#186](https://github.com/themegrill/themegrill-demo-importer/pull/186) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+2. 🔒 Closed issue [#184](https://github.com/themegrill/themegrill-demo-importer/issues/184) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+3. 🔒 Closed issue [#161](https://github.com/themegrill/themegrill-demo-importer/issues/161) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+4. 🔒 Closed issue [#162](https://github.com/themegrill/themegrill-demo-importer/issues/162) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+5. 🔒 Closed issue [#170](https://github.com/themegrill/themegrill-demo-importer/issues/170) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+6. ℹ️ Assigned PR [#186](https://github.com/themegrill/themegrill-demo-importer/pull/186) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+7. 💪 Opened PR [#186](https://github.com/themegrill/themegrill-demo-importer/pull/186) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+8. 🚀 Published release [2.1.6](https://github.com/themegrill/themegrill-demo-importer/releases/tag/2.1.6) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+9. 🗣 Commented on [#184](https://github.com/themegrill/themegrill-demo-importer/issues/184#issuecomment-7580115450) in [themegrill/themegrill-demo-importer](https://github.com/themegrill/themegrill-demo-importer)
+10. 🎉 Merged PR [#1644](https://github.com/themegrill/user-registration/pull/1644) in [themegrill/user-registration](https://github.com/themegrill/user-registration)
 <!--END_SECTION:activity-->
 
 </details>
